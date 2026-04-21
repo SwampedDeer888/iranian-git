@@ -371,14 +371,29 @@ header h1 em {
   border-bottom: 1px solid var(--line);
   padding: 1.5rem 0;
 }
-.source-notice p {
+.source-notice .source-text {
   color: var(--bone-faint);
-  line-height: 1.55;
+  line-height: 1.6;
   max-width: var(--col-reading);
   margin: 0 auto;
-  font-size: 13px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
 }
-.source-notice em { color: var(--bone-dim); }
+.source-notice .source-label {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cinnabar);
+  margin-right: 0.75rem;
+  padding-right: 0.75rem;
+  border-right: 1px solid var(--line-bright);
+}
+.source-notice em { color: var(--bone-dim); font-style: italic; }
 
 /* ================================================
    DECADE SECTIONS — chapter openers + panels
